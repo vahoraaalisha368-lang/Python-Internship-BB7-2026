@@ -1,24 +1,14 @@
-class Money:
-    def __init__(self, amount, currency):
-        self.amount = amount
-        self.currency = currency
+def process_order(order):
+    try:
+        item = order["item"]
+        price = order["price"]
+    except KeyError as e:
+        print(f"Error: Missing key {e} in order!")
+    else:
+        print(f"Order: {item} costs Rs.{price}")
+    finally:
+        print("Processing complete")
 
-    def __lt__(self, other):
-        if self.currency != other.currency:
-            raise ValueError("Cannot compare different currencies!")
-        return self.amount < other.amount
-
-    def __gt__(self, other):
-        if self.currency != other.currency:
-            raise ValueError("Cannot compare different currencies!")
-        return self.amount > other.amount
-
-    def __str__(self):
-        return f"{self.amount} {self.currency}"
-
-m1 = Money(100, "INR")
-m2 = Money(200, "INR")
-m3 = Money(50, "USD")
-
-print(m1 < m2) 
-print(m1 > m2)  
+process_order({"item": "Cake", "price": 250})
+print("---")
+process_order({"item": "Cake"})

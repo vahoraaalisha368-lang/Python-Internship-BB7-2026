@@ -1,18 +1,13 @@
-class Employee:
-    def calculate_salary(self):
-        return 50000  
+def make_greeting(language):
+    def greet(name):
+        if language == "hindi":
+            print(f"Namaste, {name}")
+        else:
+            print(f"Hello, {name}")
+    return greet
 
-class Developer(Employee):
-    def calculate_salary(self):
-        base = super().calculate_salary()
-        return base + 15000  
+hindi_greet = make_greeting("hindi")
+hindi_greet("Alisha")  
 
-class Designer(Employee):
-    def calculate_salary(self):
-        base = super().calculate_salary()
-        return base + 10000  
-
-dev = Developer()
-des = Designer()
-print("Developer Salary:", dev.calculate_salary())
-print("Designer Salary:", des.calculate_salary())
+english_greet = make_greeting("english")
+english_greet("Alisha") 

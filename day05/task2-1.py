@@ -1,16 +1,12 @@
-class Person:
-    def __init__(self, name, age):
-        self.name = name
-        self.age = age
+count = 0  
 
-class Student(Person):
-    def __init__(self, name, age, course):
-        super().__init__(name, age) 
-        self.course = course
+def my_function():
+    global count
+    count += 1
+    print(f"Called {count} times")
 
-    def study(self):
-        return f"{self.name} is studying {self.course}"
-
-s1 = Student("Alisha", 20, "Python")
-print(s1.name, s1.age, s1.course)
-print(s1.study())
+my_function()
+my_function()
+my_function()
+my_function()
+print(f"Final count: {count}")

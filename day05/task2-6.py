@@ -1,16 +1,13 @@
-class Notification:
-    def send(self):
-        print("Sending generic notification...")
+def make_validator(min_value):
+    def validator(number):
+        return number >= min_value
+    return validator
 
-class EmailNotification(Notification):
-    def send(self):
-        print("Sending Email Notification...")
+check_18 = make_validator(18)
+check_100 = make_validator(100)
 
-class SMSNotification(Notification):
-    def send(self):
-        print("Sending SMS Notification...")
+print(check_18(20))   
+print(check_18(10))   
 
-notifications = [Notification(), EmailNotification(), SMSNotification()]
-
-for n in notifications:
-    n.send()
+print(check_100(120)) 
+print(check_100(50))  

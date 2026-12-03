@@ -1,20 +1,9 @@
-class Point:
-    def __init__(self, x, y):
-        self.x = x
-        self.y = y
+def read_file_safely(filename):
+    try:
+        with open(filename, "r") as f:
+            return f.read()
+    except FileNotFoundError:
+        return "File not found"
 
-    def __eq__(self, other):
-        if isinstance(other, Point):
-            return self.x == other.x and self.y == other.y
-        return False
-
-    def __str__(self):
-        return f"({self.x}, {self.y})"
-
-p1 = Point(2, 3)
-p2 = Point(2, 3)
-p3 = Point(5, 6)
-
-print(p1)  
-print(p1 == p2)
-print(p1 == p3)  
+print(read_file_safely("data.txt")) 
+print(read_file_safely("task3-4.py"))      

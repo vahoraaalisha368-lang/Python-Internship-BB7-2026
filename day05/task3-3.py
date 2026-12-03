@@ -1,15 +1,18 @@
-class Inventory:
-    def __init__(self, items):
-        self.items = items  
+class InvalidAgeError(Exception):
+    pass
 
-    def __len__(self):
-        return len(self.items)
+def register_user(age):
+    if age < 0 or age > 120:
+        raise InvalidAgeError(f"Invalid age: {age}. Age must be between 0 and 120.")
+    return f"User registered with age {age}"
 
-    def __getitem__(self, index):
-        return self.items[index]
+try:
+    print(register_user(25))   
+    print(register_user(150))  
+except InvalidAgeError as e:
+    print(f"Error: {e}")
 
-inv = Inventory(["pen", "book", "pencil"])
-print("Total items:", len(inv))  
-print("Item 0:", inv[0])  
-print("Item 1:", inv[1])
-print("Item 2:", inv[2])
+try:
+    print(register_user(-5))
+except InvalidAgeError as e:
+    print(f"Error: {e}")

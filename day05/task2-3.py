@@ -1,16 +1,19 @@
-class Account:
-    def get_interest_rate(self):
-        return 4
+def make_counter():
+    count = 0
+    def increment():
+        nonlocal count
+        count += 1
+        return count
+    return increment
 
-class SavingsAccount(Account):
-    def get_interest_rate(self):
-        return 6.5
+counter1 = make_counter()
+counter2 = make_counter()
 
-class FixedDeposit(Account):
-    def get_interest_rate(self):
-        return 8.0
+print(counter1())  
+print(counter1())  
+print(counter1())  
 
-accounts = [Account(), SavingsAccount(), FixedDeposit()]
+print(counter2())  
 
-for acc in accounts:
-    print(acc.get_interest_rate())
+print(f"Counter1: {counter1()}") 
+print(f"Counter2: {counter2()}")  

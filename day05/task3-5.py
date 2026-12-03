@@ -1,22 +1,17 @@
-class Stack:
-    def __init__(self):
-        self.__items = []  # private list
+class OutOfRangeError(Exception):
+    pass
 
-    def push(self, item):
-        self.__items.append(item)
+while True:
+    try:
+        num = int(input("Enter a number between 1 and 10: "))
+        
+        if num < 1 or num > 10:
+            raise OutOfRangeError("Number must be between 1 and 10!")
+        
+        print(f"Valid number: {num}")
+        break  
 
-    def pop(self):
-        if not self.__items:
-            return "Stack is empty!"
-        return self.__items.pop()
-
-    def __str__(self):
-        return f"Stack: {self.__items}"
-
-s = Stack()
-s.push(10)
-s.push(20)
-s.push(30)
-print(s)  
-print("Popped:", s.pop()) 
-print(s)  
+    except ValueError:
+        print("Error: Please enter numbers only! Letters nahi chalenge.")
+    except OutOfRangeError as e:
+        print(f"Error: {e}")
