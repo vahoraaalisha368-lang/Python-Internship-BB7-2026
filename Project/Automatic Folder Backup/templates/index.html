@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Automatic Folder Backup</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            max-width: 450px;
+            margin: auto;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px #ccc;
+        }
+
+        h1 {
+            color: #2563eb;
+        }
+
+        input, select {
+            width: 90%;
+            padding: 12px;
+            margin: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            padding: 12px 25px;
+            margin: 10px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            color: white;
+        }
+
+        .start {
+            background: green;
+        }
+
+        .stop {
+            background: red;
+        }
+
+        .status {
+            background: #e0f2fe;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Automatic Folder Backup</h1>
+
+    <p>Python Folder Backup System</p>
+
+    <form method="POST">
+
+        <h3>Source Folder Path</h3>
+
+        <input
+            type="text"
+            name="source"
+            placeholder="Enter Source Folder Path"
+            required
+        >
+
+        <h3>Backup Folder Path</h3>
+
+        <input
+            type="text"
+            name="destination"
+            placeholder="Enter Backup Folder Path"
+            required
+        >
+
+        <h3>Backup Type</h3>
+
+        <select name="choice">
+            <option value="1">Copy Backup</option>
+            <option value="2">ZIP Backup</option>
+        </select>
+
+        <br>
+
+        <button
+            class="start"
+            type="submit"
+            name="action"
+            value="start">
+            Start Backup
+        </button>
+
+    </form>
+
+    <form method="POST">
+
+        <button
+            class="stop"
+            type="submit"
+            name="action"
+            value="stop">
+            Stop Backup
+        </button>
+
+    </form>
+
+    <h3>Backup Status</h3>
+
+    <div class="status">
+        {{ status }}
+    </div>
+
+    <p>Automatic Backup Interval: 5 Minutes</p>
+
+</div>
+
+</body>
+</html>

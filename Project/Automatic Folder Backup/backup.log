@@ -1,0 +1,41 @@
+2026-12-03 11:36:34,282 - Backup completed: C:\Users\DELL\Documents\Python-Internship-BB7-2026\Project\Automatic Folder Backup\Backup\Source_2026-12-03_11-36-34
+2026-12-03 11:39:29,913 - Backup completed: C:\Users\DELL\Documents\Python-Internship-BB7-2026\Project\Automatic Folder Backup\Backup\Source_2026-12-03_11-39-29.zip
+2026-12-04 10:29:25,445 - Backup completed: C:\Users\DELL\Documents\Python-Internship-BB7-2026\Project\Automatic Folder Backup\Backup\Source_2026-12-04_10-29-25
+2026-12-04 11:09:06,283 - Backup completed: C:\Users\DELL\Documents\Python-Internship-BB7-2026\Project\Automatic Folder Backup\Backup\Source_2026-12-04_11-09-06
+2026-12-04 11:23:48,839 - Backup completed: C:\Users\DELL\Documents\Python-Internship-BB7-2026\Project\Automatic Folder Backup\Backup\Source_2026-12-04_11-23-48
+2026-12-04 11:28:48,850 - Backup completed: C:\Users\DELL\Documents\Python-Internship-BB7-2026\Project\Automatic Folder Backup\Backup\Source_2026-12-04_11-28-48
+2026-12-04 11:32:36,708 - Backup completed: C:\Users\DELL\Documents\Python-Internship-BB7-2026\Project\Automatic Folder Backup\Backup\Source_2026-12-04_11-32-36.zip
+2026-12-04 11:39:45,637 - WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-04 11:39:45,637 - Press CTRL+C to quit
+2026-12-04 11:41:11,624 - 127.0.0.1 - - [04/Dec/2026 11:41:11] "GET / HTTP/1.1" 200 -
+2026-12-04 11:41:11,705 - 127.0.0.1 - - [04/Dec/2026 11:41:11] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-04 11:41:37,177 - 127.0.0.1 - - [04/Dec/2026 11:41:37] "GET / HTTP/1.1" 200 -
+2026-12-04 11:41:38,306 - 127.0.0.1 - - [04/Dec/2026 11:41:38] "GET / HTTP/1.1" 200 -
+2026-12-04 11:48:26,388 - WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-04 11:48:26,389 - Press CTRL+C to quit
+2026-12-04 17:35:37,743 - WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-04 17:35:37,743 - Press CTRL+C to quit
+2026-12-04 17:35:59,813 - 127.0.0.1 - - [04/Dec/2026 17:35:59] "GET / HTTP/1.1" 200 -
+2026-12-04 17:35:59,918 - 127.0.0.1 - - [04/Dec/2026 17:35:59] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-04 17:40:40,705 - WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-04 17:40:40,705 - Press CTRL+C to quit
+2026-12-04 17:40:40,714 -  * Restarting with stat
+2026-12-04 17:40:41,914 -  * Debugger is active!
+2026-12-04 17:40:41,921 -  * Debugger PIN: 959-643-863
+2026-12-04 17:45:48,466 - 127.0.0.1 - - [04/Dec/2026 17:45:48] "POST / HTTP/1.1" 302 -
+2026-12-04 17:45:48,484 - 127.0.0.1 - - [04/Dec/2026 17:45:48] "GET / HTTP/1.1" 200 -
+2026-12-04 17:45:48,484 - Backup completed: C:\Users\DELL\Documents\Python-Internship-BB7-2026\Project\Automatic Folder Backup\Backup\Source_2026-12-04_17-45-48
+2026-12-04 17:46:35,021 - 127.0.0.1 - - [04/Dec/2026 17:46:35] "POST / HTTP/1.1" 302 -
+2026-12-04 17:46:35,032 - 127.0.0.1 - - [04/Dec/2026 17:46:35] "GET / HTTP/1.1" 200 -
+2026-12-04 17:51:50,571 - WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-04 17:51:50,572 - Press CTRL+C to quit
+2026-12-04 17:51:50,575 -  * Restarting with stat
+2026-12-04 17:51:52,245 -  * Debugger is active!
+2026-12-04 17:51:52,247 -  * Debugger PIN: 959-643-863
+2026-12-04 17:52:19,023 - 127.0.0.1 - - [04/Dec/2026 17:52:19] "GET / HTTP/1.1" 200 -
+2026-12-04 17:52:19,119 - 127.0.0.1 - - [04/Dec/2026 17:52:19] "GET /favicon.ico HTTP/1.1" 404 -
