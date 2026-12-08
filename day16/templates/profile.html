@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile Dashboard</title>
+</head>
+<body>
+
+    <h1>Profile Dashboard: {{ name }}</h1>
+
+    {% if age >= 18 %}
+        <h2 style="color: green;">
+            Eligible to Vote
+        </h2>
+    {% else %}
+        <h2 style="color: red;">
+            Not Eligible to Vote
+        </h2>
+    {% endif %}
+
+    <h3>Favorite Programming Languages</h3>
+
+    <ul>
+        {% for language in languages %}
+            <li>{{ language }}</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
